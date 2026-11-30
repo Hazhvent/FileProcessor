@@ -1,0 +1,9 @@
+﻿C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\Program.cs
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\obj\Release\net10.0\FileProcessor.GlobalUsings.g.cs
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\obj\Release\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\obj\Release\net10.0\FileProcessor.AssemblyInfo.cs
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\obj\Release\net10.0\FileProcessor.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\appsettings.Development.json
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\appsettings.json
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\Properties\launchSettings.json
+C:\Users\cgalvez\Code\FileProcessor™\FileProcessor\Properties\PublishProfiles\FolderProfile.pubxml

@@ -40,6 +40,8 @@ namespace FileProcessor.Application.Actions
         ISender sender)
         : IRequestHandler<ProcessExternalFileActionRequest, ProcessExternalFileActionResponse>
     {
+        private const double PrimaTolerance = 1e-6;
+
         public async Task<ProcessExternalFileActionResponse> Handle(ProcessExternalFileActionRequest request, CancellationToken cancellationToken)
         {
             var doc = request.Doc;
@@ -136,7 +138,8 @@ namespace FileProcessor.Application.Actions
                 );
             }
 
-            bool isExternalPolicy = !(ramoReq == -1 && productoReq == -1 && primaReq == -1);
+            bool isPrimaSinValor = Math.Abs(primaReq - (-1)) < PrimaTolerance;
+            bool isExternalPolicy = !(ramoReq == -1 && productoReq == -1 && isPrimaSinValor);
             Polizas polizaUniversal;
             ParametrosCargaDocumentoExterno usuarioAdminUniversal;
             List<Correos> correosRevisoresUniversal;

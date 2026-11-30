@@ -1,6 +1,8 @@
 using FileProcessor.Application.Configuration;
 using FileProcessor.Infrastructure.Persistence;
 
+namespace FileProcessor;
+
 internal static class Program
 {
     public static async Task Main(string[] args)
